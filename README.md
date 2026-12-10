@@ -3,6 +3,10 @@
 foorgange 的个人 fork：在 VS Code 中使用 DeepSeek Harness，支持编辑器标签页聊天、`@dsh`、Web 端双向同步与回合级 Git 回退。
 
 <p align="center">
+  <a href="README.en.md">English</a> | <a href="README.md">简体中文</a>
+</p>
+
+<p align="center">
   <img src="media/icon.svg" width="72" height="72" alt="DeepSeek Harness for VS Code">
 </p>
 
